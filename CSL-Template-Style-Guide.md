@@ -1,6 +1,4 @@
-#CSL Template Style Guide
-
-##CSL Template Default LESS Typography
+###CSL Template Default LESS Typography
 | LESS Varible / HTML Tag          | Base Font Modifier   | Pixel Font Size | Point Font Size |
 |----------------------------------|----------------------|-----------------|-----------------|
 | @formLabelFontSize               | @baseFontSize + 0px  | 16px            | 12pt            |
@@ -23,7 +21,7 @@
 | \<h4\>\<small\>\</small\>\</h4\> | @baseFontSize - 3px  | 13px            | 10pt            |
 | \<h5\>\<small\>\</small\>\</h5\> | @baseFontSize - 4px  | 12px            | 9pt             |
 
-##CSL Template Default LESS Color Themes					
+###CSL Template Default LESS Color Themes					
 @sansFontFamily	Arial, Helvetica, sans-serif			
 @serifFontFamily	"Times New Roman", Times, serif			
 				
